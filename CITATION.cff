@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Code for: A Fixed-Output Techno-Economic Valuation of Optical Gains in Parabolic Trough Collectors"
+type: software
+authors:
+  - family-names: Waghmare
+    given-names: Sainath A.
+    affiliation: "Universitat de les Illes Balears"
+  - family-names: Cardona
+    given-names: Gabriel
+    affiliation: "Universitat de les Illes Balears"
+  - family-names: Pujol-Nadal
+    given-names: Ramon
+    affiliation: "Universitat de les Illes Balears"
+version: 1.0.0
+date-released: "TODO: release date, YYYY-MM-DD"
+doi: "TODO: Zenodo DOI after the first release"
+repository-code: "TODO: GitHub URL"
+license: MIT
