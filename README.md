@@ -70,7 +70,7 @@ Results of the SAM runs used for the cross-check in Section 4.1. Columns: case, 
 # Running the code
 
 ```
-git clone https://github.com/otsun-uib/Tech-econ.git
+git clone https://github.com/Saination/Tech-econ
 cd Tech-econ
 python run_all.py
 python check_results.py
