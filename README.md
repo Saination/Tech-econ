@@ -6,7 +6,7 @@
 
 ## 1\. `src`
 
-Folder containing the Python scripts of the study. Every script prints its results to the console. `run\\\\\\\\\\\\\\\_all.py` runs them in order and saves each output as `results/<script>.txt`. Section numbers refer to the manuscript.
+Folder containing the Python scripts of the study. Every script prints its results to the console. `run_all.py` runs them in order and saves each output as `results/<script>.txt`. Section numbers refer to the manuscript.
 
 * **`physics_core_v1.py`**:
 Energy model (optical efficiency, soiling, degradation, cloud loss, net electrical output) and the monthly DNI series (2005–2023 average, 2010 and 2019).
@@ -72,13 +72,13 @@ Results of the SAM runs used for the cross-check in Section 4.1. Columns: case, 
 ```
 git clone https://github.com/otsun-uib/Tech-econ.git
 cd Tech-econ
-python run\\\\\\\\\\\\\\\_all.py
-python check\\\\\\\\\\\\\\\_results.py
+python run_all.py
+python check_results.py
 ```
 
-Run both commands from the repository root. `run\\\\\\\\\\\\\\\_all.py` creates the folder `results/` with one log per script, and `check\\\\\\\\\\\\\\\_results.py` should end with `All checks passed.`
+Run both commands from the repository root. `run_all.py` creates the folder `results/` with one log per script, and `check_results.py` should end with `All checks passed.`
 
-To run one script alone, for example the Monte Carlo analysis: `python src/step10\\\\\\\\\\\\\\\_monte\\\\\\\\\\\\\\\_carlo\\\\\\\\\\\\\\\_uncertainty.py`.
+To run one script alone, for example the Monte Carlo analysis: `python src/monte_carlo_uncertainty.py`.
 
 
 
@@ -94,19 +94,19 @@ pip install matplotlib
 
 ```
 
-1\\\\\\\\. The full run takes about one minute. The Monte Carlo and Sobol analyses use a fixed seed (42), so a rerun gives identical results.
+1. The full run takes about one minute. The Monte Carlo and Sobol analyses use a fixed seed (42), so a rerun gives identical results.
 
 
 
-2\\\\\\\\. All constants are in `src/step5\\\\\\\\\\\\\\\_sweeps\\\\\\\\\\\\\\\_and\\\\\\\\\\\\\\\_partial\\\\\\\\\\\\\\\_lcoe.py`. Each carries a comment with its source and year.
+2. All constants are in `src/_sweeps_and_partial_lcoe.py`. Each carries a comment with its source and year.
 
 
 
-3\\\\\\\\. To use another reference plant or site, change `KAPPA\\\\\\\\\\\\\\\_UTIL` with κ = y\\\\\\\\\\\\\\\_ref / (DNI\\\\\\\\\\\\\\\_ref · η\\\\\\\\\\\\\\\_opt · η\\\\\\\\\\\\\\\_PB), and rerun `run\\\\\\\\\\\\\\\_all.py`.
+3. To use another reference plant or site, change `KAPPA_UTIL` with κ = y_ref / (DNI_ref · η_opt · η_PB), and rerun `run_all.py`.
 
 
 
-4\\\\\\\\. The cost stack holds the solar field, site improvements, the heat transfer fluid system, indirect costs and O\\\\\\\\\\\\\\\&M. It holds no power-block capital, storage, fossil backup, taxes or financing structure.
+4. The cost stack holds the solar field, site improvements, the heat transfer fluid system, indirect costs and O&M. It holds no power-block capital, storage, fossil backup, taxes or financing structure.
 
 
 
